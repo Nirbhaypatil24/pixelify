@@ -1,0 +1,47 @@
+name: pixelify
+description: A cross-platform Flutter camera app that converts photos into pixel art in real time.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Camera access
+  camera: ^0.10.5+9
+
+  # Low-level pixel manipulation
+  image: ^4.1.7
+
+  # File system paths
+  path_provider: ^2.1.2
+  path: ^1.9.0
+
+  # Sharing to other apps
+  share_plus: ^9.0.0
+
+  # Save images to device gallery
+  gal: ^2.2.0
+
+  # Runtime permission management
+  permission_handler: ^11.3.0
+
+  # State management
+  provider: ^6.1.2
+
+  # Smooth animations
+  flutter_animate: ^4.5.0
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
